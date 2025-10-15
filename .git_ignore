@@ -1,0 +1,54 @@
+# --- Python cache / build ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual envs ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- OS / Editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Logs / temp ---
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# --- Data & artifacts (common) ---
+*.csv
+*.tsv
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Experiment outputs in this repo ---
+# Top-level results
+Results/
+
+# Any nested results or saved models (e.g., baseline_codes/Results, NAS/SavedModels, NN/SavedModels, etc.)
+**/Results/
+**/MODEL/
+**/Dataset/
+
+# Common trainer logs
+runs/
+wandb/
+mlruns/
+tensorboard/
+lightning_logs/

@@ -1,0 +1,12 @@
+Data Collection:
+
+read_APCData --> Need the apcdata folder from dropbox in the same directory
+
+Data Processing:
+1. Route_Specific_Dataframe
+2. Get_trip_ST_ET
+3. Get_Trip_Stats
+4. Prepare_Samples
+5. Previous_Trip_Data
+6. Weather_Data --> Need stop location file "carta_gtfs_stops.csv"
+7. Final_Cleanup
